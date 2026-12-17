@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gezi Albümüm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- menü -->
+  <header class="ust-menu">
+    <a class="logo" href="#album">Gezi Albümüm</a>
+    <nav>
+      <a class="menu-link aktif" href="#album">Albüm</a>
+      <a class="menu-link" href="#harita">Haritam</a>
+      <a class="menu-link" href="#hakkimda">Hakkımda</a>
+    </nav>
+  </header>
+
+  <section class="kapak" id="album">
+    <h1>Türkiye'den Kareler</h1>
+    <p>2026'da gezdiğim yerler</p>
+    <div class="rozetler">
+      <span class="rozet">7 fotoğraf</span>
+      <span class="rozet">6 şehir</span>
+      <span class="rozet">2026</span>
+    </div>
+  </section>
+
+  <!-- filtreler -->
+  <div class="filtreler">
+    <button class="filtre aktif" data-filtre="hepsi">Tümü</button>
+    <button class="filtre" data-filtre="doga">Doğa</button>
+    <button class="filtre" data-filtre="deniz">Deniz</button>
+    <button class="filtre" data-filtre="sehir">Şehir</button>
+    <button class="filtre" data-filtre="dag">Dağ</button>
+  </div>
+
+  <!-- kartlar -->
+  <main class="kartlar">
+
+    <article class="kart one-cikan" data-kategori="doga">
+      <img src="resimler/kapadokya.jpg" alt="Göreme üzerinde uçan balonlar">
+      <div class="kart-bilgi">
+        <h2>Balonlar ve Peribacaları</h2>
+        <div class="kart-alt">
+          <span class="etiket">Doğa</span>
+          <span class="konum">📍 Kapadokya</span>
+          <span class="tarih">Nisan 2026</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="kart" data-kategori="deniz">
+      <img src="resimler/oludeniz.jpg" alt="Ölüdeniz'e yukarıdan bakış">
+      <div class="kart-bilgi">
+        <h2>Turkuaz Koy</h2>
+        <div class="kart-alt">
+          <span class="etiket">Deniz</span>
+          <span class="konum">📍 Ölüdeniz</span>
+          <span class="tarih">Haziran 2026</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="kart" data-kategori="sehir">
+      <img src="resimler/istanbul.jpg" alt="Gün batımında Sultanahmet silueti">
+      <div class="kart-bilgi">
+        <h2>Gün Batımında Siluet</h2>
+        <div class="kart-alt">
+          <span class="etiket">Şehir</span>
+          <span class="konum">📍 İstanbul</span>
+          <span class="tarih">Mart 2026</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="kart" data-kategori="dag">
+      <img src="resimler/agri.jpg" alt="Karlı Ağrı Dağı">
+      <div class="kart-bilgi">
+        <h2>Karlı Zirve</h2>
+        <div class="kart-alt">
+          <span class="etiket">Dağ</span>
+          <span class="konum">📍 Ağrı Dağı</span>
+          <span class="tarih">Ocak 2026</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="kart" data-kategori="doga">
+      <img src="resimler/pamukkale.jpg" alt="Pamukkale travertenleri">
+      <div class="kart-bilgi">
+        <h2>Beyaz Travertenler</h2>
+        <div class="kart-alt">
+          <span class="etiket">Doğa</span>
+          <span class="konum">📍 Pamukkale</span>
+          <span class="tarih">Mayıs 2026</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="kart" data-kategori="deniz">
+      <img src="resimler/vapur.jpg" alt="Gün batımında Boğaz'da vapur">
+      <div class="kart-bilgi">
+        <h2>Boğaz'da Vapur</h2>
+        <div class="kart-alt">
+          <span class="etiket">Deniz</span>
+          <span class="konum">📍 İstanbul</span>
+          <span class="tarih">Mart 2026</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="kart" data-kategori="sehir">
+      <img src="resimler/saat-kulesi.jpg" alt="İzmir Saat Kulesi ve palmiyeler">
+      <div class="kart-bilgi">
+        <h2>Saat Kulesi</h2>
+        <div class="kart-alt">
+          <span class="etiket">Şehir</span>
+          <span class="konum">📍 İzmir</span>
+          <span class="tarih">Temmuz 2026</span>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <section class="bolum" id="harita">
+    <h2>Haritam</h2>
+    <p>Bu yıl gezdiğim şehirler:</p>
+    <table>
+      <tr>
+        <th>Şehir</th>
+        <th>Bölge</th>
+        <th>Fotoğraf</th>
+      </tr>
+      <tr>
+        <td>Nevşehir</td>
+        <td>İç Anadolu</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>Muğla</td>
+        <td>Ege</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>İstanbul</td>
+        <td>Marmara</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>Ağrı</td>
+        <td>Doğu Anadolu</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>Denizli</td>
+        <td>Ege</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>İzmir</td>
+        <td>Ege</td>
+        <td>1</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="bolum" id="hakkimda">
+    <h2>Hakkımda</h2>
+    <p>
+      Merhaba! Gezmeyi çok seviyorum. Bu sitede 2026'da gittiğim
+      ve en çok sevdiğim yerleri topladım.
+    </p>
+  </section>
+
+  <footer class="alt-bilgi">© 2026 Gezi Albümüm</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
